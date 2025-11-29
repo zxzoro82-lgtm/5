@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人介绍 - 专业与爱好</title>
+    <!-- 引入 Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- 设置默认字体为 Inter --><style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f9; /* 浅灰色背景 */
+            color: #1f2937; /* 深色文字 */
+        }
+        /* 自定义主色调 */
+        .primary-color {
+            color: #3b82f6; /* 蓝色 */
+        }
+        .bg-primary-color {
+            background-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="antialiased p-4 md:p-8">
+
+    <!-- 主容器 --><div class="max-w-4xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden">
+        
+        <!-- 头部概览 --><header class="p-6 md:p-10 bg-primary-color text-white flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+            <!-- 头像 --><div class="flex-shrink-0">
+                <!-- 更新为 Google Drive 链接作为头像 --><img src="https://drive.google.com/uc?export=view&id=18AO0TochRCadIJqmqfg9IkdypmQxjupb" 
+                     onerror="this.onerror=null;this.src='https://placehold.co/128x128/93c5fd/ffffff?text=ME'"
+                     alt="个人头像" class="w-24 h-24 md:w-32 md:h-32 rounded-full border-4 border-white object-cover shadow-lg">
+            </div>
+            <!-- 姓名和简介 --><div>
+                <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight">王明</h1>
+                <p class="mt-2 text-lg md:text-xl font-light opacity-90">技术探索者 | 跨领域学习者 | 创意生活实践家</p>
+            </div>
+        </header>
+
+        <!-- 内容区域 --><main class="p-6 md:p-10 space-y-12">
+
+            <!-- 自我介绍 --><section id="introduction">
+                <h2 class="text-2xl font-bold border-l-4 border-primary-color pl-3 mb-4">关于我</h2>
+                <div class="text-gray-700 leading-relaxed space-y-3">
+                    <p>我是一名热衷于探索前沿技术的软件工程师/设计师，拥有多年的项目开发与管理经验。我坚信技术不仅是解决问题的工具，更是连接创意与现实的桥梁。</p>
+                    <p>在日常工作中，我注重简洁高效的解决方案和用户体验。业余时间，我喜欢通过多元化的爱好来平衡生活，这些爱好不仅丰富了我的视野，也为我的专业工作带来了新的灵感。</p>
+                    <p>我热衷于不断学习，将不同领域的知识融会贯通，期待在未来的项目中与您合作，共同创造价值。</p>
+                </div>
+            </section>
+
+            <!-- 爱好与项目 --><section id="hobbies">
+                <h2 class="text-2xl font-bold border-l-4 border-primary-color pl-3 mb-6">爱好与实践</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- 爱好卡片：摄影 --><div class="hobby-card p-5 bg-gray-50 rounded-xl shadow-md hover:shadow-lg transition duration-300 cursor-pointer border border-gray-100" data-hobby="photography">
+                        <svg class="w-8 h-8 primary-color mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.867-1.297A2 2 0 0111.373 3h1.254a2 2 0 011.664.89l.867 1.297a2 2 0 001.664.89H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <h3 class="text-lg font-semibold mb-1">摄影</h3>
+                        <p class="text-sm text-gray-500">捕捉光影，定格瞬间的情绪与故事。</p>
+                    </div>
+
+                    <!-- 爱好卡片：旅行 --><div class="hobby-card p-5 bg-gray-50 rounded-xl shadow-md hover:shadow-lg transition duration-300 cursor-pointer border border-gray-100" data-hobby="travel">
+                        <svg class="w-8 h-8 primary-color mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243m13.414 0a7 7 0 10-13.414 0m13.414 0H21m-2.843 0H3"></path></svg>
+                        <h3 class="text-lg font-semibold mb-1">旅行</h3>
+                        <p class="text-sm text-gray-500">探索未知文化，体验不同的生活方式。</p>
+                    </div>
+
+                    <!-- 爱好卡片：阅读与学习 --><div class="hobby-card p-5 bg-gray-50 rounded-xl shadow-md hover:shadow-lg transition duration-300 cursor-pointer border border-gray-100" data-hobby="reading">
+                        <svg class="w-8 h-8 primary-color mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.409 9.333 5 8 5a2 2 0 00-2 2v8l3.454-2.843A4 4 0 0112 11.55v1.45m0 0a2 2 0 100 4 2 2 0 000-4z"></path></svg>
+                        <h3 class="text-lg font-semibold mb-1">阅读与学习</h3>
+                        <p class="text-sm text-gray-500">保持对新知的好奇心与批判性思维。</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 联系方式 --><section id="contact">
+                <h2 class="text-2xl font-bold border-l-4 border-primary-color pl-3 mb-6">联系我</h2>
+                <div class="space-y-4">
+                    <!-- 邮箱 --><div class="flex items-center space-x-3">
+                        <svg class="w-6 h-6 primary-color flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 6v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"></path></svg>
+                        <span id="email-content" class="text-gray-700 font-medium">wang.ming.dev@example.com</span>
+                        <button onclick="copyToClipboard('email')" 
+                                class="text-xs px-2 py-1 bg-gray-100 text-gray-600 rounded-full hover:bg-gray-200 transition duration-150">
+                            点击复制
+                        </button>
+                    </div>
+
+                    <!-- 微信 (使用链接跳转或提示复制) --><div class="flex items-center space-x-3">
+                        <svg class="w-6 h-6 primary-color flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span id="wechat-content" class="text-gray-700 font-medium">Ming_Tech_life</span>
+                        <button onclick="copyToClipboard('wechat')" 
+                                class="text-xs px-2 py-1 bg-gray-100 text-gray-600 rounded-full hover:bg-gray-200 transition duration-150">
+                            点击复制
+                        </button>
+                        <span id="copy-message" class="text-sm text-green-600 opacity-0 transition duration-300"></span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- 模态窗口 (Modal) 结构 --><div id="modal-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden items-center justify-center p-4">
+        <div id="modal-content-wrapper" class="bg-white rounded-xl shadow-2xl max-w-lg w-full overflow-hidden transform scale-95 transition-all duration-300">
+            <!-- Modal Header --><div class="p-5 border-b flex justify-between items-center">
+                <h3 id="modal-title" class="text-xl font-bold"></h3>
+                <button id="modal-close-btn" class="text-gray-400 hover:text-gray-600">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <!-- Modal Body --><div id="modal-body" class="p-5 text-gray-700 max-h-96 overflow-y-auto">
+                <!-- 详情内容将由 JS 动态插入 --></div>
+        </div>
+    </div>
+
+    <!-- JavaScript 交互逻辑 --><script>
+        // 爱好详情数据
+        const hobbyDetails = {
+            photography: {
+                title: "摄影：光影的叙事者",
+                content: `
+                    <p class="mb-3">主要关注人文纪实和城市风光。我相信每一张照片都承载着一个独特的故事和瞬间的情感。</p>
+                    <h4 class="font-semibold mt-4 mb-2 text-primary-color">项目经历/设备</h4>
+                    <ul class="list-disc list-inside space-y-1 ml-4">
+                        <li><strong>街头纪实：</strong> 曾花费半年时间记录某城市老街区变迁，形成一组系列作品。</li>
+                        <li><strong>常用设备：</strong> 富士 X 系列（轻便、色彩优秀），后期软件：Lightroom / Capture One。</li>
+                        <li><strong>理念：</strong> 学习使用色彩和构图来增强叙事的力量。</li>
+                    </ul>
+                `
+            },
+            travel: {
+                title: "旅行：脚步丈量的世界",
+                content: `
+                    <p class="mb-3">我将旅行视为学习和充电的方式。比起热门景点，我更喜欢深度体验当地文化，与当地人交流。</p>
+                    <h4 class="font-semibold mt-4 mb-2 text-primary-color">旅行足迹与方式</h4>
+                    <ul class="list-disc list-inside space-y-1 ml-4">
+                        <li><strong>东南亚背包行：</strong> 曾独自背包穿越泰国、越南，锻炼了独立解决问题的能力。</li>
+                        <li><strong>文化体验：</strong> 在京都体验传统手工艺，在柏林学习历史。</li>
+                        <li><strong>目标：</strong> 每年至少探索一个全新且拥有独特历史背景的城市或地区。</li>
+                    </ul>
+                `
+            },
+            reading: {
+                title: "阅读与学习：跨越知识的边界",
+                content: `
+                    <p class="mb-3">保持终身学习的态度是我的核心动力。阅读范围涵盖技术趋势、心理学、商业史和经典文学。</p>
+                    <h4 class="font-semibold mt-4 mb-2 text-primary-color">近期关注方向</h4>
+                    <ul class="list-disc list-inside space-y-1 ml-4">
+                        <li><strong>技术：</strong> 人工智能模型原理、WebAssembly 在前端的应用。</li>
+                        <li><strong>商业：</strong> 平台经济模型、硅谷创业文化史。</li>
+                        <li><strong>技能提升：</strong> 正在系统学习英文学术写作和演讲技巧。</li>
+                    </ul>
+                `
+            }
+        };
+
+        const modalOverlay = document.getElementById('modal-overlay');
+        const modalTitle = document.getElementById('modal-title');
+        const modalBody = document.getElementById('modal-body');
+        const modalCloseBtn = document.getElementById('modal-close-btn');
+        const hobbyCards = document.querySelectorAll('.hobby-card');
+        const copyMessageSpan = document.getElementById('copy-message');
+
+        // --- Modal 逻辑 ---
+
+        /**
+         * 打开模态窗口并填充内容
+         * @param {string} hobbyKey - 爱好键名
+         */
+        function openModal(hobbyKey) {
+            const detail = hobbyDetails[hobbyKey];
+            if (detail) {
+                modalTitle.innerHTML = detail.title;
+                modalBody.innerHTML = detail.content;
+                modalOverlay.classList.remove('hidden');
+                modalOverlay.classList.add('flex');
+                document.body.style.overflow = 'hidden'; // 禁止背景滚动
+            }
+        }
+
+        /**
+         * 关闭模态窗口
+         */
+        function closeModal() {
+            modalOverlay.classList.add('hidden');
+            modalOverlay.classList.remove('flex');
+            document.body.style.overflow = ''; // 恢复背景滚动
+        }
+
+        // 绑定爱好卡片的点击事件
+        hobbyCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const hobbyKey = card.getAttribute('data-hobby');
+                openModal(hobbyKey);
+            });
+        });
+
+        // 绑定关闭按钮事件
+        modalCloseBtn.addEventListener('click', closeModal);
+
+        // 绑定背景遮罩点击关闭事件
+        modalOverlay.addEventListener('click', (event) => {
+            // 只有点击到 overlay 本身时才关闭 (而不是点击到 content wrapper)
+            if (event.target === modalOverlay) {
+                closeModal();
+            }
+        });
+
+
+        // --- 复制到剪贴板逻辑 ---
+
+        /**
+         * 复制指定联系方式的内容到剪贴板
+         * @param {string} type - 'email' 或 'wechat'
+         */
+        function copyToClipboard(type) {
+            const contentElement = document.getElementById(`${type}-content`);
+            let contentToCopy = contentElement ? contentElement.textContent : '';
+
+            if (contentToCopy) {
+                // 创建一个临时的textarea元素
+                const tempTextArea = document.createElement('textarea');
+                tempTextArea.value = contentToCopy;
+                document.body.appendChild(tempTextArea);
+
+                // 选中并执行复制命令
+                tempTextArea.select();
+                try {
+                    const successful = document.execCommand('copy');
+                    
+                    // 显示复制成功消息
+                    if (successful) {
+                        copyMessageSpan.textContent = `${type === 'email' ? '邮箱' : '微信号'}已复制！`;
+                        copyMessageSpan.classList.remove('opacity-0');
+                        copyMessageSpan.classList.add('opacity-100');
+                        
+                        // 2秒后隐藏消息
+                        setTimeout(() => {
+                            copyMessageSpan.classList.remove('opacity-100');
+                            copyMessageSpan.classList.add('opacity-0');
+                        }, 2000);
+                    } else {
+                         // 失败时可以在控制台打印
+                        console.error('复制失败，请手动复制。');
+                        copyMessageSpan.textContent = '复制失败，请手动复制。';
+                        copyMessageSpan.classList.remove('opacity-0');
+                        copyMessageSpan.classList.add('opacity-100');
+                        setTimeout(() => {
+                            copyMessageSpan.classList.remove('opacity-100');
+                            copyMessageSpan.classList.add('opacity-0');
+                        }, 2000);
+                    }
+                } catch (err) {
+                    console.error('无法执行复制命令: ', err);
+                } finally {
+                    document.body.removeChild(tempTextArea); // 移除临时元素
+                }
+            }
+        }
+    </script>
+</body>
+</html>
